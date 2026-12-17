@@ -13,12 +13,14 @@ The original neural experiments used PyTorch 2.6.0 with CUDA 12.4. Use a CUDA-en
 Place the separately supplied files in a directory with this structure:
 
     dataset/
-      ao_thun_nam/{static_products.csv,dynamic_products.csv}
-      chuot_khong_day/{static_products.csv,dynamic_products.csv}
-      sua/{static_products.csv,dynamic_products.csv}
-      tai_nghe_khong_day/{static_products.csv,dynamic_products.csv}
+      T-shirt/{static_products.csv,dynamic_products.csv}
+      Wireless-mouse/{static_products.csv,dynamic_products.csv}
+      Milk/{static_products.csv,dynamic_products.csv}
+      Wireless-headphone/{static_products.csv,dynamic_products.csv}
       interactions_v4.parquet
       product_text_embeddings.npz
+
+The dataset is at [Nam2452110/PORT](https://huggingface.co/datasets/Nam2452110/PORT)
 
 The embedding archive must contain the original product IDs and their corresponding 64-dimensional vectors in the product_ids and embeddings arrays. The interaction file contains the archived synthetic labels and generating probabilities. See [manifest.json](manifest.json) for original input checksums. For example, on Windows, use Get-FileHash with the SHA256 algorithm to check an input file.
 
