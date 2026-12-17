@@ -1,0 +1,116 @@
+{
+  "description": "Checksums of the original inputs supplied separately.",
+  "files": [
+    {
+      "path": "interactions_v4.parquet",
+      "bytes": 860736,
+      "sha256": "91396ff51b39e2c80854e7379579afcbddb99d12eca23071252286a3f73b5083",
+      "identical_to_source": true,
+      "shape": [
+        116400,
+        12
+      ]
+    },
+    {
+      "path": "interactions_v4_stats.json",
+      "bytes": 2368,
+      "sha256": "cab8fe6db2b7fbb8ef9035390982932e765735760d721ad822d79b45b7edddd5",
+      "identical_to_source": true
+    },
+    {
+      "path": "product_text_embeddings.npz",
+      "bytes": 747702,
+      "sha256": "e1af1ed5080ff6aa0881f1e1c48f8e6b9c4b055a7982915dbe00eec4349ffc9b",
+      "identical_to_source": true,
+      "arrays": {
+        "product_ids": [
+          3086
+        ],
+        "embeddings": [
+          3086,
+          64
+        ]
+      }
+    },
+    {
+      "path": "ao_thun_nam/static_products.csv",
+      "bytes": 165819,
+      "sha256": "d8595007c7e01c2fea62ac828d87d8a02ca790b7c442b013ac459b6d4f4b5393",
+      "identical_to_source": true,
+      "shape": [
+        1090,
+        6
+      ]
+    },
+    {
+      "path": "ao_thun_nam/dynamic_products.csv",
+      "bytes": 189525,
+      "sha256": "4ed67ab568a8399c1d29ccce7de7c36c3328c8da4814b5081126ca265c5a3a40",
+      "identical_to_source": true,
+      "shape": [
+        3376,
+        13
+      ]
+    },
+    {
+      "path": "chuot_khong_day/static_products.csv",
+      "bytes": 78634,
+      "sha256": "e07fad980ac7e8e597d07a5ec2ebde793028db7829311985a385ab185f2d75a3",
+      "identical_to_source": true,
+      "shape": [
+        463,
+        6
+      ]
+    },
+    {
+      "path": "chuot_khong_day/dynamic_products.csv",
+      "bytes": 139047,
+      "sha256": "baf7eb8d6ebd72c22a82c421095ab205b87c0508a178c874ba49830935f67178",
+      "identical_to_source": true,
+      "shape": [
+        2467,
+        13
+      ]
+    },
+    {
+      "path": "sua/static_products.csv",
+      "bytes": 160215,
+      "sha256": "adbb62ebf15c5df4f44a5088d7e25e3c27fe5345a933967b41f1ff26f4a21529",
+      "identical_to_source": true,
+      "shape": [
+        1070,
+        6
+      ]
+    },
+    {
+      "path": "sua/dynamic_products.csv",
+      "bytes": 145456,
+      "sha256": "dc2cb118132ab2f437f4b0afa442a089162645ecd5522ec40c26dd14335689d5",
+      "identical_to_source": true,
+      "shape": [
+        2058,
+        13
+      ]
+    },
+    {
+      "path": "tai_nghe_khong_day/static_products.csv",
+      "bytes": 85159,
+      "sha256": "79326492372d45a624aeeeb142eabb27dc3abceea1f973503edf7bdedcdefeaf",
+      "identical_to_source": true,
+      "shape": [
+        463,
+        6
+      ]
+    },
+    {
+      "path": "tai_nghe_khong_day/dynamic_products.csv",
+      "bytes": 139728,
+      "sha256": "b0eb9d369cbfb5927ff6f39bd73a48147ea2647d516e2e48e36e0affd3633b07",
+      "identical_to_source": true,
+      "shape": [
+        2509,
+        13
+      ]
+    }
+  ]
+}

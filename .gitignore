@@ -1,0 +1,12 @@
+dataset/
+artifacts/
+reports/
+runs*/
+STATE.json
+__pycache__/
+.venv/
+.env
+*.zip
+*.parquet
+*.npz
+*.pt
